@@ -1,8 +1,8 @@
 # OCR Screen Translator
 Простой экранный переводчик на Python с современным интерфейсом, созданным с помощью Flet.
 
-[![Python](https://img.shields.io/badge/Python-3.7+-blue.svg)](https://python.org)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.7+-blue.svg?style=flat-square)](https://python.org)
+[![License](https://img.shields.io/badge/License-MIT-18181B?style=flat-square)](LICENSE)
 
 ## 📜 История проекта
 
